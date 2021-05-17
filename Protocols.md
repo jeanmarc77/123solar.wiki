@@ -1,5 +1,5 @@
-yourprotocol.php (This script is called as much as possible)
-════════════════
+## yourprotocol.php (This script is called as much as possible)
+
 
 $CMD_POOLING The command that request your com. app. You should use the ${'ADR'.$invt_num} variable as inverter adress (IP or RS-485) and ${'COMOPTION'.$invt_num} as parameter options.
 $CMD_RETURN The return string. Always initialize to allow the 'Communication Error' test
@@ -15,13 +15,13 @@ $KWHT is the total counter (a Wh precision is needed)
 
 $RET should equal 'OK' only if the dataset is complete
 
-yourprotocol_startup.php (Called once a day few minutes after daily start-up)
-════════════════════════
+## yourprotocol_startup.php (Called once a day few minutes after daily start-up)
+
 $CMD_INFO Command that generate a info text file
 $CMD_SYNC Command that sync inverter's time
 
-yourprotocol_check.php (Called each x minutes defined by the admin)
-══════════════════════
+## yourprotocol_check.php (Called each x minutes defined by the admin)
+
 $STATE Command that return inverter's status
 $ALARM Command that return inverter's 'alarms'
 $MESSAGE Command that return inverter's 'messages'
@@ -35,6 +35,6 @@ $RET should equal 'OK' if all correct
 
 
 
-../config/sensor/your_sensor.php
-════════════════════════════════
+## ../config/sensor/your_sensor.php
+
 $SR irradiation sensor value W/m²
