@@ -10,8 +10,8 @@ Configure your system
 * [root@plugpc ~]# hostnamectl set-hostname Plugbox
 
 
-To list available zones use: * timedatectl list-timezones
-* set-keymap
+To list available zones use: [timedatectl list-timezones](https://wiki.archlinux.org/index.php/Time#Time_zone)
+and [set-keymap](https://wiki.archlinux.org/index.php/KEYMAP)
 
 Add you hosts name in hosts list,it should match the one you previously set
 
