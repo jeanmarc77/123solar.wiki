@@ -91,14 +91,14 @@ If you wish to received email notification from 123Solar, install msmtp (Easy an
 edit the configuration file /etc/msmtprc, if you use gmail, you better generate an application password.
 
 eg :
-# Accounts will inherit settings from this section
+\# Accounts will inherit settings from this section
 defaults
 auth on
 tls on
 
 tls_trust_file /etc/ssl/certs/ca-certificates.crt
 
-# Gmail address
+\# Gmail address
 account gmail
 host smtp.gmail.com
 port 587
@@ -106,7 +106,7 @@ from youraccount@gmail.com
 user youraccount@gmail.com
 password spoutnik
 
-# Set a default account
+\# Set a default account
 account default : gmail
 
 The permission and ownership of /etc/msmtprc should be set -precisely- to -rw------- 1 http root
@@ -128,4 +128,3 @@ Go then in your browser for configuration (eg: http://yourIP/123solar/).
 Once the http authentication files have been setup, you need to uncomment the lines "Uncomment those lines" in the /etc/nginx/nginx.conf example.
 
 * [root@plugpc ~]# systemctl restart nginx
-
