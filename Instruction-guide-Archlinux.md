@@ -88,28 +88,31 @@ Allow the http user to run aurora and use the com ports :
 If you wish to received email notification from 123Solar, install msmtp (Easy and simple SMTP client)
 
 * [root@plugpc ~]# pacman -Sy msmtp ca-certificates
+
 edit the configuration file /etc/msmtprc, if you use gmail, you better generate an application password.
 
 eg :
-\# Accounts will inherit settings from this section
-defaults
-auth on
-tls on
-
-tls_trust_file /etc/ssl/certs/ca-certificates.crt
-
-\# Gmail address
-account gmail
-host smtp.gmail.com
-port 587
-from youraccount@gmail.com
-user youraccount@gmail.com
-password spoutnik
-
-\# Set a default account
-account default : gmail
-
+***
+\# Accounts will inherit settings from this section<br>
+defaults<br>
+auth on<br>
+tls on<br>
+<br>
+tls_trust_file /etc/ssl/certs/ca-certificates.crt<br>
+<br>
+\# Gmail address<br>
+account gmail<br>
+host smtp.gmail.com<br>
+port 587<br>
+from youraccount@gmail.com<br>
+user youraccount@gmail.com<br>
+password spoutnik<br>
+<br>
+\# Set a default account<br>
+account default : gmail<br>
+***
 The permission and ownership of /etc/msmtprc should be set -precisely- to -rw------- 1 http root
+
 * [root@plugpc ~]# chmod 600 /etc/msmtprc
 * [root@plugpc ~]# chown http:root /etc/msmtprc
 
