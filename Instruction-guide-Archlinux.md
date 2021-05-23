@@ -91,23 +91,23 @@ If you wish to received email notification from 123Solar, install msmtp (Easy an
 edit the configuration file /etc/msmtprc, if you use gmail, you better generate an application password.
 
 eg :
-`# Accounts will inherit settings from this section`
-`defaults`
-`auth on`
-`tls on`
+# Accounts will inherit settings from this section
+defaults
+auth on
+tls on
 
-`tls_trust_file /etc/ssl/certs/ca-certificates.crt`
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
 
-`# Gmail address`
-`account gmail`
-`host smtp.gmail.com`
-`port 587`
-`from youraccount@gmail.com`
-`user youraccount@gmail.com`
-`password spoutnik`
+# Gmail address
+account gmail
+host smtp.gmail.com
+port 587
+from youraccount@gmail.com
+user youraccount@gmail.com
+password spoutnik
 
-`# Set a default account`
-`account default : gmail`
+# Set a default account
+account default : gmail
 
 The permission and ownership of /etc/msmtprc should be set -precisely- to -rw------- 1 http root
 * [root@plugpc ~]# chmod 600 /etc/msmtprc
