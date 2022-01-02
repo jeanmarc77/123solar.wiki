@@ -83,8 +83,7 @@ I still can't get it to work
 Please go to http://your_server/123solar/admin/ help page, it usually respond to common problems.
 
 ## I still can't get it to work or something still wrong
-Please always update to the latest release before yelling. The bug/issue may have already been reported and corrected. Sorry but I don't have the time/ressource to maintain previous versions.
 You could enable debug mode and restart 123solar, then check what the error log returns in the debugger. It usually contain many hints of what goes wrong.
-And, please, always test your communication alone and make sure it is reliable before starting 123solar.
+Please, always test your communication alone and make sure it is reliable before starting 123solar.
 
 
