@@ -54,11 +54,8 @@ Sure, check the 123Solar team
 Yes, there is 'wrapper'. Check the meterN household example
 
 ## # Can i submit code or participate to the project ?
-This is a small project. The code and the UI should respect the principle : Simple while powerfull.
+Sure, the code and the UI should respect the principle : Simple while powerfull.
 That mean simple to admin and to use, light-weight, fast, clean UI, less is more, etc..
-Right now, to keep the consistency it is handled by one person.
-If you want to submit code, i will decide if it respect the project philosophy.
-Bugs clean-up are obviously welcome.
 
 # Help :
 ## How to setup a SMTP client ?
