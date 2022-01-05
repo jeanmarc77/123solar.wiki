@@ -1,5 +1,5 @@
 ## How to setup a SMTP client ?
-Look for "Installation and configuration of SMTP" on the guide.
+Look for "Installation and configuration of SMTP" on the instruction guide.
 
 ## How to update ?
 Use the updater and follow the procedure. You may also :
