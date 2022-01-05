@@ -1,5 +1,4 @@
 # Yet todo :
-* Update the release trough github
 * Show power/prod in title bar
 * Clean <input type="text" required />
 * json_encode float ini_set 'serialize_precision'
