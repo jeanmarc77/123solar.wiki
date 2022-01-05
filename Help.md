@@ -1,4 +1,3 @@
-# Help :
 ## How to setup a SMTP client ?
 Look for "Installation and configuration of SMTP" on the guide.
 
