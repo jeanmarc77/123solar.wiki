@@ -2,74 +2,72 @@
 Look for "Installation and configuration of SMTP" on the instruction guide.
 
 ## How to update ?
-Use the updater and follow the procedure. You may also :
-Stop 123Solar, remove everything but keep a copy of "data" & "config" directories.
-Extract the latest archive on your web server's folder. (tar -xzvf 123solar*.tar.gz)
+Use the updater and follow the procedure. You may also :<br>
+Stop 123Solar, remove everything but keep a copy of "data" & "config" directories.<br>
+Extract the latest archive on your web server's folder. (tar -xzvf 123solar*.tar.gz)<br>
 Import your previous "data" & "config" directories. Then, go into the 123Solar administration.
 
 ## How to start 123solar on boot ?
-systemd or SysVinit run as process 1
-Check if you use initd or systemd with this command : ps 1
-
-For sysvinit, edit /etc/rc.local file and add the line: /usr/bin/curl http://localhost/123solar/scripts/boot123s.php
+Check if you use initd or systemd.<br>
+For sysvinit, edit /etc/rc.local file and add the line: /usr/bin/curl http://localhost/123solar/scripts/boot123s.php<br>
 If you use systemd: Download '123solar.service' and put it in /etc/systemd/system then type : systemctl enable 123solar
 
 ## I get many "Communication Error" in the event log
-Please read the communication app manual. For aurora, try it alone and adjust the parameters (-Y, -R, -l, -P). Change then the communication options in the admin. interface.
+Please read the communication app manual. For aurora, try it alone and adjust the parameters (-Y, -R, -l, -P). <br>
+Change then the communication options in the admin. interface.
 
 ## I can't get SBFspot for SMA working
 Copy SBFspot.cfg to config/SBFspot_0.cfg, where 0 is your inverter's number.
-I still can't get it to work
 
 ## Why, the "top value" on the main daily graph is different than "Max. instantaneous power" and "Power peak" in the dashboard ?
-It show precisely the average power value during a 5min period. It is not an instant power.
-Why, the "Max. instantaneous power" value on the main page aren't the same than the "Power peak" in the dashboard ?
-The "Max. instantaneous power" shown bellow the main gauge is catched by 123solar. It mean that it depend of the pooling time which can vary : according to the pooling frequency (have a slow serial communication connection), have several inverters to check... It isn't (nor will ever be) able to get real-time values.
+It show precisely the average power value during a 5min period. It is not an instant power.<br>
+
+## Why, the "Max. instantaneous power" value on the main page aren't the same than the "Power peak" in the dashboard ?
+The "Max. instantaneous power" shown bellow the main gauge is catched by 123solar. <br>
+It mean that it depend of the pooling time which can vary : according to the pooling frequency (have a slow serial communication connection), have several inverters to check... It isn't (nor will ever be) able to get real-time values.<br>
 The peak values shown in dashboard are, on the other hand, reported by the inverter (if available).
 
 ## Telegram bot howto
-[Make your own bot](https://telegram.me/botfather) with /newbot and keep your token private.
-Add it to your group following the "find it at t.me/your_bot".
-Then request curl -s -X POST https://api.telegram.org/bot<TOKEN>/getUpdates and get the "chat":{"id"} number.
+[Make your own bot](https://telegram.me/botfather) with /newbot and keep your token private.<br>
+Add it to your group following the "find it at t.me/your_bot".<br>
+Then request curl -s -X POST https://api.telegram.org/bot<TOKEN>/getUpdates and get the "chat":{"id"} number.<br>
 Then, in 123s or mN use your private bot's token and chat ID.
 
 If you wish to make a group :
-Go to Botfather and /setjoingroups, enable your bot.
-Make a group add the persons you wish plus your bot.
-Go in https://web.telegram.org/ open your group and retrieve the number (... g123456789)
+Go to Botfather and /setjoingroups, enable your bot.<br>
+Make a group add the persons you wish plus your bot.<br>
+Go in https://web.telegram.org/ open your group and retrieve the number (... g123456789)<br>
 Put the chat number with a negative value (-123456789) into 123s and mN interface
 
 ## Persistent device naming
-If you use several USB converters it's wiser to set a persistent naming.
-Get device details with udevadm info -a -n /dev/ttyUSB0
-You can assign a name via attibutes : SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="solar"
+If you use several USB converters it's wiser to set a persistent naming.<br>
+Get device details with udevadm info -a -n /dev/ttyUSB0<br>
+You can assign a name via attibutes : SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="solar"<br>
 Or more conveniently via the physical place of the converter udevadm info -a -n /dev/ttyUSB0 | grep KERNELS. Obviously, you should keep the converter in the same USB port place.
 
-Now create a rules file /etc/udev/rules.d/99-ttyUSB.rules
+Now create a rules file /etc/udev/rules.d/99-ttyUSB.rules<br>
 
 `SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="solar"`<br>
 `SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", ATTRS{idProduct}=="8036", SYMLINK+="arduino"`<br>
 `SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="uno"`<br>
 `SUBSYSTEM=="tty", KERNELS=="1-1.2", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="2303", SYMLINK+="sdm"`<br>
 
-udevadm control --reload then udevadm trigger
+udevadm control --reload then udevadm trigger<br>
 You can now call /dev/solar or /dev/whatever 
 
 ## php-fpm over 7.4.0 can't access devices
-Due to the hardening options for systemd service units, you need to set PrivateDevices=false (In Arch, might be =no) in php-fpm.service.
-
-Do so with systemctl edit --full php-fpm.service
-Then systemctl daemon-reload & systemctl restart php-fpm
-
+Due to the hardening options for systemd service units, you need to set PrivateDevices=false (In Arch, might be =no) in php-fpm.service. <br>
+Do so with systemctl edit --full php-fpm.service <br>
+Then systemctl daemon-reload & systemctl restart php-fpm <br>
 Now php-fpm have access to /dev but it can't write LCK files for com. apps. You also need to chmod 777 /var/lock/.
 
 ##  MSMTP problem
-The permission and ownership of /etc/msmtprc should be set -precisely- to -rw------- 1 http (or www-data root)
-[root@plugpc ~]# chmod 600 /etc/msmtprc
-[root@plugpc ~]# chown http:root /etc/msmtprc
+The permission and ownership of /etc/msmtprc should be set -precisely- to -rw------- 1 http (or www-data root)<br>
+`[root@plugpc ~]# chmod 600 /etc/msmtprc`<br>
+`[root@plugpc ~]# chown http:root /etc/msmtprc`<br>
 Then restart you webserver and php-fpm
 
 ## I still can't get it to work or something still wrong
-Please go to http://your_server/123solar/admin/ help page, it usually respond to common problems.
-You could enable debug mode and restart 123solar, then check what the error log returns in the debugger. It usually contain many hints of what goes wrong.
+Please go to http://your_server/123solar/admin/ help page, it usually respond to common problems.<br>
+You could enable debug mode and restart 123solar, then check what the error log returns in the debugger. It usually contain many hints of what goes wrong.<br>
 Please, always test your communication alone and make sure it is reliable before starting 123solar.
