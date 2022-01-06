@@ -41,7 +41,7 @@ It can
 Yes, it monitor inverter alarms and warnings as well as Grid Voltage, Riso and i Leak. 123Solar can send you an email and also use the Pushover service or Telegram to received instant notification on your mobile.
 
 ## Can 123Solar live feed PVoutput.org?
-Sure, check the 123Solar team
+Sure, check the [123solar team](https://pvoutput.org/listteam.jsp?tid=317)
 
 ## Can it feed PVoutput.org with consumption?
 Yes, there is 'wrapper'. Check the meterN household example
