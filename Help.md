@@ -63,7 +63,7 @@ Then systemctl daemon-reload & systemctl restart php-fpm
 
 Now php-fpm have access to /dev but it can't write LCK files for com. apps. You also need to chmod 777 /var/lock/.
 
-#  MSMTP problem
+##  MSMTP problem
 The permission and ownership of /etc/msmtprc should be set -precisely- to -rw------- 1 http (or www-data root)
 [root@plugpc ~]# chmod 600 /etc/msmtprc
 [root@plugpc ~]# chown http:root /etc/msmtprc
