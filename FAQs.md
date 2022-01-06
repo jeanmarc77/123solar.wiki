@@ -40,12 +40,6 @@ It can
 ## Can 123Solar send alarms and warning messages?
 Yes, it monitor inverter alarms and warnings as well as Grid Voltage, Riso and i Leak. 123Solar can send you an email and also use the Pushover service or Telegram to received instant notification on your mobile.
 
-## Why, the "top value" on the main daily graph is different than "Max. instantaneous power" and "Power peak" in the dashboard ?
-It show precisely the average power value during a 5min period. It is not an instant power.
-Why, the "Max. instantaneous power" value on the main page aren't the same than the "Power peak" in the dashboard ?
-The "Max. instantaneous power" shown bellow the main gauge is catched by 123solar. It mean that it depend of the pooling time which can vary : according to the pooling frequency (have a slow serial communication connection), have several inverters to check... It isn't (nor will ever be) able to get real-time values.
-The peak values shown in dashboard are, on the other hand, reported by the inverter (if available).
-
 ## Can 123Solar live feed PVoutput.org?
 Sure, check the 123Solar team
 
