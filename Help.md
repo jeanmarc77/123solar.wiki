@@ -1,6 +1,3 @@
-## How to setup a SMTP client ?
-Look for "Installation and configuration of SMTP" on the instruction guide.
-
 ## How to update ?
 Use the updater and follow the procedure. You may also :<br>
 Stop 123Solar, remove everything but keep a copy of "data" & "config" directories.<br>
@@ -60,6 +57,9 @@ Due to the hardening options for systemd service units, you need to set PrivateD
 Do so with systemctl edit --full php-fpm.service <br>
 Then systemctl daemon-reload & systemctl restart php-fpm <br>
 Now php-fpm have access to /dev but it can't write LCK files for com. apps. You also need to chmod 777 /var/lock/.
+
+## How to setup a SMTP client ?
+Look for "Installation and configuration of SMTP" on the instruction guide.
 
 ##  MSMTP problem
 The permission and ownership of /etc/msmtprc should be set -precisely- to -rw------- 1 http (or www-data root)<br>
