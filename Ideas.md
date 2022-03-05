@@ -1,6 +1,7 @@
 # Yet todo :
 * Show power/prod in title bar
-* Clean <input type="text" required />
+* Clean \<input type="text" required />\
+* Update user personal styles
 * json_encode float ini_set 'serialize_precision'
 * Put update info in log
 * Review readings multi
