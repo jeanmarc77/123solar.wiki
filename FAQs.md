@@ -44,7 +44,10 @@ Yes, it monitor inverter alarms and warnings as well as Grid Voltage, Riso and i
 Sure, check the [123solar team](https://pvoutput.org/listteam.jsp?tid=317)
 
 ## Can it feed PVoutput.org with consumption?
-Yes, there is 'wrapper'. Check the meterN household example
+Yes, there is 'wrapper'. Check the into config/pvoutput/consumption/ meterN household example
+
+## Can i change the send PVoutput.org temperature ?
+Check config/pvoutput/temperature/ and create your own
 
 ## Can i submit code or participate to the project ?
 Sure, the code and the UI should respect the principle : Simple while powerfull.<br>
