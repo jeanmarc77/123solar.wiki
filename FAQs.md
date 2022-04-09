@@ -37,13 +37,13 @@ Yes and it can be extended to 4 arrays (MPPT)
 ## Does it monitor an irradiation sensor ?
 It can
 
-## Can 123Solar send alarms and warning messages?
+## Can 123Solar send alarms and warning messages ?
 Yes, it monitor inverter alarms and warnings as well as Grid Voltage, Riso and i Leak. 123Solar can send you an email and also use the Pushover service or Telegram to received instant notification on your mobile.
 
-## Can 123Solar live feed PVoutput.org?
+## Can 123Solar live feed PVoutput.org ?
 Sure, check the [123solar team](https://pvoutput.org/listteam.jsp?tid=317)
 
-## Can it feed PVoutput.org with consumption?
+## Can it feed PVoutput.org with consumption ?
 Yes, there is 'wrapper'. Check the into config/pvoutput/consumption/ meterN household example
 
 ## Can i change the send PVoutput.org temperature ?
