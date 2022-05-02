@@ -1,3 +1,6 @@
+## How to install
+Check README ! Latest stable version is [here](https://github.com/jeanmarc77/123solar/releases)<br>
+
 ## How to update ?
 Use the updater and follow the procedure. You may also :<br>
 Stop 123Solar, remove everything but keep a copy of "data" & "config" directories.<br>
