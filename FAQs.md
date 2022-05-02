@@ -1,3 +1,6 @@
+## What's 123Solar requirements ?
+It just need a web server and PHP, no databases are needed. The calendar and curl extensions have to be enable in php.
+
 ## Will 123Solar work with Windows ?
 Not right now. The code will certainly need some minors tweaks to make it work. <br>
 Still, the code will work on any unix-like. All you need is a communication application and a webserver with PHP.
