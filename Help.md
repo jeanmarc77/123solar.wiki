@@ -7,7 +7,7 @@ Import your previous "data" & "config" directories. Then, go into the 123Solar a
 ## How to start 123solar on boot ?
 Check if you use initd or systemd.<br>
 For sysvinit, edit /etc/rc.local file and add the line: /usr/bin/curl http://localhost/123solar/scripts/boot123s.php<br>
-If you use systemd: Download '123solar.service' and put it in /etc/systemd/system then type : systemctl enable 123solar
+If you use systemd: Download '123solar.service' and put it in /etc/systemd/system then type : `systemctl enable 123solar`
 
 ## I get many "Communication Error" in the event log
 Please read the communication app manual. For aurora, try it alone and adjust the parameters (-Y, -R, -l, -P). <br>
@@ -27,7 +27,7 @@ The peak values shown in dashboard are, on the other hand, reported by the inver
 ## Telegram bot howto
 [Make your own bot](https://telegram.me/botfather) with /newbot and keep your token private.<br>
 Add it to your group following the "find it at t.me/your_bot".<br>
-Then request curl -s -X POST https://api.telegram.org/bot<TOKEN>/getUpdates and get the "chat":{"id"} number.<br>
+Then request `curl -s -X POST https://api.telegram.org/bot<TOKEN>/getUpdates` and get the "chat":{"id"} number.<br>
 Then, in 123s or mN use your private bot's token and chat ID.
 
 If you wish to make a group :
@@ -38,7 +38,7 @@ Put the chat number with a negative value (-123456789) into 123s and mN interfac
 
 ## Persistent device naming
 If you use several USB converters it's wiser to set a persistent naming.<br>
-Get device details with udevadm info -a -n /dev/ttyUSB0<br>
+Get device details with `udevadm info -a -n /dev/ttyUSB0`<br>
 You can assign a name via attibutes : SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="solar"<br>
 Or more conveniently via the physical place of the converter udevadm info -a -n /dev/ttyUSB0 | grep KERNELS. Obviously, you should keep the converter in the same USB port place.
 
