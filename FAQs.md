@@ -14,7 +14,7 @@ But there is also support for Danfoss, Delta, Effekta/Enersolis, Fronius, Omnik,
 Yes, it is released under the GNU GPLv3 license (General Public License)
 
 ## So, it's free ?
-Yes but Highcharts, the javascript charting library bundled in this package is free for non-commercial use only.
+Yes but Highcharts, the javascript charting library used in this package is free for non-commercial use only.
 
 ## Did i plan to use a database like MySQL or SQLlite ?
 No. Database have pros and cons: They are useful when there's a need to search complex queries but we mainly need to read sequencials datas.<br> dB are also great to deal high loads of requests but here, there is no need to modify nor to cache lots of datas: it is a personal logger.<br>
