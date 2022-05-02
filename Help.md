@@ -49,14 +49,14 @@ Now create a rules file /etc/udev/rules.d/99-ttyUSB.rules<br>
 `SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="uno"`<br>
 `SUBSYSTEM=="tty", KERNELS=="1-1.2", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="2303", SYMLINK+="sdm"`<br>
 
-udevadm control --reload then udevadm trigger<br>
+`udevadm control --reload` then `udevadm trigger`<br>
 You can now call /dev/solar or /dev/whatever 
 
 ## php-fpm over 7.4.0 can't access devices
 Due to the hardening options for systemd service units, you need to set PrivateDevices=false (In Arch, might be =no) in php-fpm.service. <br>
-Do so with systemctl edit --full php-fpm.service <br>
-Then systemctl daemon-reload & systemctl restart php-fpm <br>
-Now php-fpm have access to /dev but it can't write LCK files for com. apps. You also need to chmod 777 /var/lock/.
+Do so with `systemctl edit --full php-fpm.service` <br>
+Then `systemctl daemon-reload` & `systemctl restart php-fpm` <br>
+Now php-fpm have access to /dev but it can't write LCK files for com. apps. You also need to `chmod 777 /var/lock/`.
 
 ## How to setup a SMTP client ?
 Look for "Installation and configuration of SMTP" on the instruction guide.
