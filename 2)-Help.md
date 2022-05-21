@@ -71,13 +71,13 @@ The permission and ownership of /etc/msmtprc should be set -precisely- to -rw---
 Then restart you webserver and php-fpm
 
 ##  How to send consumption to PVoutput ?
-If you use meterN you have to edit config/pvoutput/consumption/meterN.php wrapper. (Check details into the file)<br>
+If you use meterN, you have to edit config/pvoutput/consumption/meterN.php wrapper. (Check details into the file)<br>
 If you use another source, your script shall return $CONSUMED_WHD (Daily Watt per hour) and $CONSUMED_W (Watt) values
 
 ##  How to send PVoutput extended data ?
-Edit config/pvoutput/extended/extended1.php, where X are the first PVo (system. ID)<br>
+Edit config/pvoutput/extended/extended1.php, where 1 is the first PVo system. ID<br>
 You can send $pvo_v7 up to $pvo_v12 values.<br>
-If you wish, you can send 123s lastest csv data using $array2[x]. $array2[x] where x is the number in the row: [0] is Time, [27] is KWHT.<br>
+If you wish, you can send 123s lastest csv data using $array2. $array2[x] where x is the number in the row: [0] is Time, [27] is KWHT.<br>
 eg: If you want to send the second grid voltage (G2V), edit $pvo_v7=round($array2[16], 1);
 
 ## I still can't get it to work or something still wrong
