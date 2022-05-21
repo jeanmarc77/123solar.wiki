@@ -87,4 +87,4 @@ eg: If you want to send the second grid voltage (G2V), edit $pvo_v7=round($array
 Use the latest release and always test your communication alone and make sure it is reliable before starting 123solar.
 Go to http://your_server/123solar/admin/ help page, it usually respond to common problems.<br>
 You could enable debug mode and restart 123solar, then check what the error log returns in the debugger. It usually contain many hints of what goes wrong.<br>
-Please only use github's issues for 123solar bugs and enhancements and not purely related about communication app.
+Please only use github's issues for 123solar bugs and enhancements and not help, sorry i don't have much time for that.
