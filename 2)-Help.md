@@ -70,6 +70,9 @@ The permission and ownership of /etc/msmtprc should be set -precisely- to -rw---
 `[root@plugpc ~]# chown http:root /etc/msmtprc`<br>
 Then restart you webserver and php-fpm
 
+##  How to send temperature to PVoutput ?
+Check config/pvoutput/temperature/ and edit the example or create your own script. It shall return $TEMP value.
+
 ##  How to send consumption to PVoutput ?
 If you use meterN, you have to edit config/pvoutput/consumption/meterN.php wrapper. (Check details into the file)<br>
 If you use another source, your script shall return $CONSUMED_WHD (Daily Watt per hour) and $CONSUMED_W (Watt) values
