@@ -9,8 +9,8 @@ Import your previous "data" & "config" directories. Then, go into the 123Solar a
 
 ## How to start 123solar on boot ?
 Check if you use initd or systemd.<br>
-For sysvinit, edit /etc/rc.local file and add the line: /usr/bin/curl http://localhost/123solar/scripts/boot123s.php<br>
-If you use systemd: Download '123solar.service' and put it in /etc/systemd/system then type : `systemctl enable 123solar`
+For sysvinit, edit /etc/rc.local file and add the line: `/usr/bin/curl http://localhost/123solar/scripts/boot123s.php`<br>
+If you use systemd: Download '123solar.service' in misc/ and put it in /etc/systemd/system then type : `systemctl enable 123solar`
 
 ## I get many "Communication Error" in the event log
 Please read the communication app manual. For aurora, try it alone and adjust the parameters (-Y, -R, -l, -P). <br>
