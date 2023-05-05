@@ -24,7 +24,8 @@ Plus: Damaged database may affect the rest of the application. Plain flat files 
 ## Is a 5 minutes logging enough ?
 A 5 min logging is more than enough to have relevant data.<br>
 Still, the pooling of gauges and live data updates as much as possible !<br>
-Can i run 123Solar once in a day to retrieve datas, start it later on or stop it earlier ?<br>
+
+## Can i run 123Solar once in a day to retrieve datas, start it later on or stop it earlier ?<br>
 No, it's a logger. It should run continously or at least before down and after the sunset to get precise production datas.<br>
 Also, a serious monitoring needs to run continuously.
 
