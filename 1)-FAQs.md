@@ -7,7 +7,7 @@ Still, the code will work on any unix-like. All you need is a communication appl
 
 ## Which inverters does 123Solar support ?
 For Aurora Power One, 123Solar rely on the communication application from Curtronics.com.<br>
-For SMA, it rely on 485solar-get. For SMA over bluetooth, on SBF-spot.<br>
+For SMA, it rely on 485solar-get. For SMA over bluetooth, on SBF-spot via Sma speedwire.<br>
 But there is also support for Danfoss, Delta, Effekta/Enersolis, Fronius, Omnik, Piko, JFY inverters, Voltronics Infinisolar 10k, ....
 
 ## Is it open-source ?
